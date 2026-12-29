@@ -4,3 +4,7 @@ Thumbs.db
 desktop.ini
 *.tmp
 ~$*
+
+# PDF files & raw taiLieu folder (keep repo lightweight for GitHub)
+*.pdf
+taiLieu/
