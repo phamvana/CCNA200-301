@@ -205,3 +205,7 @@ R1# copy running-config startup-config
 2. Bạn gõ `show ip interface brief` trên Router và thấy cổng `Gi0/0` báo `administratively down / down`. Nguyên nhân là gì và gõ lệnh gì để khắc phục?
 3. Khi `PC0` (`192.168.1.10`) gửi gói tin đến `PC1` (`192.168.2.10`) qua `Router0`, ở chặng từ `PC0` tới `Router0`, địa chỉ **MAC đích** trong Frame là MAC của thiết bị nào?
 4. Nếu bạn cấu hình xong trên Router rồi rút điện mà quên gõ `copy running-config startup-config`, điều gì sẽ xảy ra và tại sao?
+
+---
+
+[Sơ đồ ghi nhớ lệnh CLI →](01-so-do-ghi-nho-lenh-cli.md) | [Bài 2 →](../Bai-02/02-subnetting-ipv4-va-vlsm.md) | [← Trang chủ Repo](../../README.md)

@@ -116,4 +116,4 @@ Tìm **Subnet Mask đầy đủ**, **Network ID**, **Broadcast**, và **Dải Ho
 
 ---
 
-[← Quay lại Bài 2](02-subnetting-ipv4-va-vlsm.md) | [← Trang chủ Repo](../README.md)
+[← Quay lại Bài 2](02-subnetting-ipv4-va-vlsm.md) | [← Trang chủ Repo](../../README.md)

@@ -99,3 +99,7 @@
    - `exit` chỉ lùi **1 bước**; `end` nhảy **thẳng về `#`**.
 3. **Tại sao có lúc phải thêm `do` phía trước lệnh `show`?**
    - Vì lệnh `show` thuộc **Tầng 2 (`#`)**. Đang đứng ở Tầng 3 hoặc Tầng 4 mà muốn xem nhanh không cần `exit` thì thêm `do` (ví dụ: `do show ip interface brief`).
+
+---
+
+[← Quay lại Bài 1](01-nen-tang-mang-va-cli.md) | [Bài 2 →](../Bai-02/02-subnetting-ipv4-va-vlsm.md) | [← Trang chủ Repo](../../README.md)

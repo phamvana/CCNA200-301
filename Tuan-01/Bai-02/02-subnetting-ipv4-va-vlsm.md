@@ -218,7 +218,7 @@ Trên **`PC-IT`** (*Desktop → Command Prompt*), lần lượt chạy:
 4. Quay lại **`PC-IT`**, gõ `arp -d` (xóa bảng ARP cũ) rồi `ping 192.168.10.70` → **Kết quả: `Request timed out` (mất sạch 100%)!**
    * **Giải thích:** Vì đeo mặt nạ `/24`, `PC-IT` tưởng nhầm `192.168.10.70` nằm **cùng mạng LAN** nên tự phát ARP tìm trực tiếp thay vì gửi cho Default Gateway `192.168.10.1`.
 5. Sửa lại Subnet Mask của `PC-IT` về đúng **`255.255.255.192`** → ping lại sẽ **thông ngay lập tức** dù đã tắt `Proxy ARP`!
-6. Gõ `wr` trên `R1` và lưu file Lab thành `Tuan-01/BAI_2.pkt`.
+6. Gõ `wr` trên `R1` và lưu file Lab thành `Tuan-01/Bai-02/BAI_2.pkt`.
 
 ---
 
@@ -234,3 +234,7 @@ Trên **`PC-IT`** (*Desktop → Command Prompt*), lần lượt chạy:
    Hai máy này có nằm **cùng một mạng con (Subnet)** không? Tại sao?
 4. Cho địa chỉ `10.10.25.130/22`. Tìm **Network ID** và **Broadcast** của mạng con này.
 5. Nếu bạn gán địa chỉ `192.168.10.63/26` cho một máy tính thì có hợp lệ không? Tại sao?
+
+---
+
+[← Bài 1](../Bai-01/01-nen-tang-mang-va-cli.md) | [Bộ 20 Bài Tập Tính Nhanh →](02-bai-tap-luyen-subnetting.md) | [← Trang chủ Repo](../../README.md)
