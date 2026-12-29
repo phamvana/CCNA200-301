@@ -13,6 +13,7 @@ Kho lưu trữ tài liệu học tập, sơ đồ lệnh CLI, tài liệu CCNA V
 - [Sơ Đồ Ghi Nhớ Toàn Bộ Lệnh CLI – Bài 1](Tuan-01/01-so-do-ghi-nho-lenh-cli.md)
 - [File Lab Packet Tracer – Bài 1 (`BAI_1.pkt`)](Tuan-01/BAI_1.pkt)
 - [Bài 2: Chia Mạng Con IPv4 (Subnetting & VLSM)](Tuan-01/02-subnetting-ipv4-va-vlsm.md)
+- [Bộ 20 Bài Tập Luyện Phản Xạ Tính Nhanh Subnetting & VLSM](Tuan-01/02-bai-tap-luyen-subnetting.md)
 - [File Lab Packet Tracer – Bài 2 (`BAI_2.pkt`)](Tuan-01/BAI_2.pkt)
 
 ---

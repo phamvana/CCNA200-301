@@ -207,13 +207,18 @@ Trên **`PC-IT`** (*Desktop → Command Prompt*), lần lượt chạy:
 * `ping 192.168.10.70` (sang phòng Sales)
 * `ping 192.168.10.100` (sang phòng Mgmt)
 
-#### Bước 5: Thí nghiệm "Phá Lab" hiểu sâu Subnet Mask *(Rất đáng thử!)*
+#### Bước 5: Thí nghiệm "Phá Lab" hiểu sâu Subnet Mask & Proxy ARP *(Rất đáng thử!)*
 1. Vào **`PC-IT` → IP Configuration**, cố tình đổi sai Subnet Mask từ `255.255.255.192` thành **`255.255.255.0`**.
-2. Mở Command Prompt của `PC-IT` gõ lại `ping 192.168.10.70` → **Kết quả: `Request timed out` (mất sạch 100%)!**
-3. **Giải thích (cực hay ra thi Troubleshooting):**
-   * Vì đeo mặt nạ `/24`, `PC-IT` tưởng nhầm `192.168.10.70` nằm **cùng mạng LAN** với mình nên tự phát ARP đi tìm trực tiếp (bị chặn lại ở `R1`), chứ **không chịu gửi lên Default Gateway `192.168.10.1`**!
-4. Sửa lại Subnet Mask của `PC-IT` về đúng **`255.255.255.192`** → ping lại sẽ thông ngay lập tức!
-5. Lưu file Lab thành `Tuan-01/BAI_2.pkt`.
+2. Thử `ping 192.168.10.70` → **Bất ngờ: vẫn ping thông (`TTL=127`)!** Gõ `arp -a` trên `PC-IT` sẽ thấy cả `192.168.10.1` và `192.168.10.70` có **chung 1 địa chỉ MAC** (MAC của `R1 Gi0/0`) — đó là do Router Cisco **bật mặc định `Proxy ARP`** (trả lời ARP hộ cho các mạng mà nó biết đường đi).
+3. Trên **`R1`**, tắt Proxy ARP ở cổng `g0/0` (khuyến nghị bảo mật thực tế):
+   ```ios
+   R1(config)# interface g0/0
+   R1(config-if)# no ip proxy-arp
+   ```
+4. Quay lại **`PC-IT`**, gõ `arp -d` (xóa bảng ARP cũ) rồi `ping 192.168.10.70` → **Kết quả: `Request timed out` (mất sạch 100%)!**
+   * **Giải thích:** Vì đeo mặt nạ `/24`, `PC-IT` tưởng nhầm `192.168.10.70` nằm **cùng mạng LAN** nên tự phát ARP tìm trực tiếp thay vì gửi cho Default Gateway `192.168.10.1`.
+5. Sửa lại Subnet Mask của `PC-IT` về đúng **`255.255.255.192`** → ping lại sẽ **thông ngay lập tức** dù đã tắt `Proxy ARP`!
+6. Gõ `wr` trên `R1` và lưu file Lab thành `Tuan-01/BAI_2.pkt`.
 
 ---
 
