@@ -44,4 +44,19 @@ Kho lưu trữ tài liệu học tập, sơ đồ lệnh CLI, tài liệu CCNA V
 18. [Chapter 18: Understanding REST and JSON *(Hiểu về REST và JSON)*](CCNAv2/Chapter-18.md)
 19. [Chapter 19: Understanding Ansible, Puppet, and Chef *(Tìm hiểu Ansible, Puppet và Chef)*](CCNAv2/Chapter-19.md)
 
+---
+
+### Giáo Trình: Quản Trị Mạng Nâng Cao – DTTYC (`QuanTriMangNangCao/`)
+- **[Mục lục Giáo trình Quản trị mạng nâng cao](QuanTriMangNangCao/README.md)**
+1. [Chương 01: Network Fundamentals & IP](QuanTriMangNangCao/Chuong-01.md)
+2. [Chương 02: Switching - VLAN & Network Segmentation](QuanTriMangNangCao/Chuong-02.md)
+3. [Chương 03: Routing, Inter-VLAN, OSPF & NAT](QuanTriMangNangCao/Chuong-03.md)
+4. [Chương 04: Network Troubleshooting](QuanTriMangNangCao/Chuong-04.md)
+5. [Chương 05: Tổng quan hạ tầng số, hệ thống thông tin và trách nhiệm quản trị mạng tại cấp xã/phường](QuanTriMangNangCao/Chuong-05.md)
+6. [Chương 06: Khảo sát hiện trạng và thiết kế mô hình mạng LAN tại xã/phường](QuanTriMangNangCao/Chuong-06.md)
+7. [Chương 07: Thiết kế IP Plan, VLAN và phân vùng mạng theo mục đích sử dụng](QuanTriMangNangCao/Chuong-07.md)
+8. [Chương 08: Đảm bảo an toàn mạng LAN theo cấp độ hệ thống thông tin](QuanTriMangNangCao/Chuong-08.md)
+9. [Chương 09: Giám sát, vận hành và xử lý sự cố mạng](QuanTriMangNangCao/Chuong-09.md)
+10. [Chương 10: Thiết kế, bảo vệ và giám sát mô hình mạng LAN an toàn cho UBND xã/phường](QuanTriMangNangCao/Chuong-10.md)
+
 > *Ghi chú: Toàn bộ tệp PDF gốc nằm trong thư mục `taiLieu/` trên máy cục bộ và được loại trừ khỏi GitHub qua `.gitignore` để giữ kho lưu trữ gọn nhẹ.*
