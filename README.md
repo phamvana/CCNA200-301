@@ -20,6 +20,9 @@ Kho lưu trữ tài liệu học tập, sơ đồ lệnh CLI, tài liệu CCNA V
 - [Bộ 20 Bài Tập Luyện Phản Xạ Tính Nhanh Subnetting & VLSM](Tuan-01/Bai-02/02-bai-tap-luyen-subnetting.md)
 - [File Lab Packet Tracer – Bài 2 (`BAI_2.pkt`)](Tuan-01/Bai-02/BAI_2.pkt)
 
+#### Bài 3 – Địa Chỉ IPv6 & SLAAC/EUI-64 (`Tuan-01/Bai-03/`)
+- [Lý thuyết & Lab 03: Cấu Trúc, Rút Gọn & Các Loại Địa Chỉ IPv6](Tuan-01/Bai-03/03-dia-chi-ipv6.md)
+
 ---
 
 ### CCNA 200-301 Volume 2 – Tài Liệu Slide Song Ngữ Anh – Việt (`CCNAv2/`)

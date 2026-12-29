@@ -20,8 +20,8 @@
 > **Lưu ý:** Vì đã có nền tảng IT, hãy lướt nhanh lý thuyết cơ bản và ưu tiên mở Cisco Packet Tracer thực hành ngay.
 
 ### Tuần 1: Mạng Cơ Bản & Chia Mạng Con (Subnetting)
-- [ ] Ôn nhanh mô hình OSI và TCP/IP, các loại cáp mạng và giao diện cơ bản.
-- [ ] Luyện phản xạ tính nhanh **Subnetting IPv4 (VLSM)** (mục tiêu: tính nhẩm trong dưới 1 phút/câu).
+- [x] Ôn nhanh mô hình OSI và TCP/IP, các loại cáp mạng và giao diện cơ bản.
+- [x] Luyện phản xạ tính nhanh **Subnetting IPv4 (VLSM)** (mục tiêu: tính nhẩm trong dưới 1 phút/câu).
 - [ ] Nắm vững cấu trúc địa chỉ và các loại địa chỉ **IPv6**.
 
 ### Tuần 2 – Tuần 3: Chuyển Mạch (Switching)

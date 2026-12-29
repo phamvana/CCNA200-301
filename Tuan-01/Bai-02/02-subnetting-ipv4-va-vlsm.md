@@ -237,4 +237,4 @@ Trên **`PC-IT`** (*Desktop → Command Prompt*), lần lượt chạy:
 
 ---
 
-[← Bài 1](../Bai-01/01-nen-tang-mang-va-cli.md) | [Bộ 20 Bài Tập Tính Nhanh →](02-bai-tap-luyen-subnetting.md) | [← Trang chủ Repo](../../README.md)
+[← Bài 1](../Bai-01/01-nen-tang-mang-va-cli.md) | [Bộ 20 Bài Tập Tính Nhanh](02-bai-tap-luyen-subnetting.md) | [Bài 3: IPv6 →](../Bai-03/03-dia-chi-ipv6.md) | [← Trang chủ Repo](../../README.md)
