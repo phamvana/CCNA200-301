@@ -22,6 +22,7 @@ Kho lưu trữ tài liệu học tập, sơ đồ lệnh CLI, tài liệu CCNA V
 
 #### Bài 3 – Địa Chỉ IPv6 & SLAAC/EUI-64 (`Tuan-01/Bai-03/`)
 - [Lý thuyết & Lab 03: Cấu Trúc, Rút Gọn & Các Loại Địa Chỉ IPv6](Tuan-01/Bai-03/03-dia-chi-ipv6.md)
+- [File Lab Packet Tracer – Bài 3 (`Bai_3.pkt`)](Tuan-01/Bai-03/Bai_3.pkt)
 
 ---
 

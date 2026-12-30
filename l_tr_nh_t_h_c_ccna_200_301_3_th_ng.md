@@ -22,7 +22,7 @@
 ### Tuần 1: Mạng Cơ Bản & Chia Mạng Con (Subnetting)
 - [x] Ôn nhanh mô hình OSI và TCP/IP, các loại cáp mạng và giao diện cơ bản.
 - [x] Luyện phản xạ tính nhanh **Subnetting IPv4 (VLSM)** (mục tiêu: tính nhẩm trong dưới 1 phút/câu).
-- [ ] Nắm vững cấu trúc địa chỉ và các loại địa chỉ **IPv6**.
+- [x] Nắm vững cấu trúc địa chỉ và các loại địa chỉ **IPv6**.
 
 ### Tuần 2 – Tuần 3: Chuyển Mạch (Switching)
 - [ ] Thực hành cấu hình **VLAN** và **Trunking (802.1Q)**.
