@@ -198,4 +198,4 @@ R1# copy running-config startup-config
 
 ---
 
-[← Bài 2](../Bai-02/02-subnetting-ipv4-va-vlsm.md) | [← Trang chủ Repo](../../README.md)
+[← Bài 2](../Bai-02/02-subnetting-ipv4-va-vlsm.md) | [Tuần 2 – Bài 1: VLAN & Trunking →](../../Tuan-02/Bai-01/01-vlan-va-trunking.md) | [← Trang chủ Repo](../../README.md)

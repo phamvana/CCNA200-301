@@ -26,6 +26,13 @@ Kho lưu trữ tài liệu học tập, sơ đồ lệnh CLI, tài liệu CCNA V
 
 ---
 
+### Tuần 2 – Tuần 3: Chuyển Mạch (Switching)
+
+#### Bài 1 – VLAN & Trunking 802.1Q (`Tuan-02/Bai-01/`)
+- [Lý thuyết & Lab 04: VLAN & Trunking (802.1Q)](Tuan-02/Bai-01/01-vlan-va-trunking.md)
+
+---
+
 ### CCNA 200-301 Volume 2 – Tài Liệu Slide Song Ngữ Anh – Việt (`CCNAv2/`)
 
 #### Tầng Giao Vận & Bảo Mật (Transport & Security)
